@@ -1,0 +1,101 @@
+Store_ID,Store_Name,Store_Type,City,State,Country,Manager,Store_Size_sqft,Opening_Year
+STR001,NovaMart Kolkata,Hypermarket,Kolkata,West Bengal,India,Neha Gupta,12530,2019
+STR002,NovaMart Nagpur,Hypermarket,Nagpur,Maharashtra,India,Priya Verma,11124,2012
+STR003,NovaMart Delhi,Hypermarket,Delhi,Delhi,India,Pooja Nair,5176,2016
+STR004,NovaMart Pune,Express Store,Pune,Maharashtra,India,Priya Verma,5200,2020
+STR005,NovaMart Nagpur,Express Store,Nagpur,Maharashtra,India,Amit Sharma,12110,2012
+STR006,NovaMart Visakhapatnam,Hypermarket,Visakhapatnam,Andhra Pradesh,India,Rahul Singh,3338,2013
+STR007,NovaMart Indore,Express Store,Indore,Madhya Pradesh,India,Neha Gupta,14899,2017
+STR008,NovaMart Visakhapatnam,Hypermarket,Visakhapatnam,Andhra Pradesh,India,Rohit Mishra,5883,2013
+STR009,NovaMart Guwahati,Supermarket,Guwahati,Assam,India,Rohit Mishra,10574,2018
+STR010,NovaMart Guwahati,Hypermarket,Guwahati,Assam,India,Priya Verma,3315,2017
+STR011,NovaMart Indore,Hypermarket,Indore,Madhya Pradesh,India,Anjali Sahoo,10405,2015
+STR012,NovaMart Bhubaneswar,Supermarket,Bhubaneswar,Odisha,India,Anjali Sahoo,6831,2023
+STR013,NovaMart Pune,Supermarket,Pune,Maharashtra,India,Rohit Mishra,12231,2023
+STR014,NovaMart Indore,Supermarket,Indore,Madhya Pradesh,India,Priya Verma,13650,2013
+STR015,NovaMart Jaipur,Supermarket,Jaipur,Rajasthan,India,Priya Verma,9676,2025
+STR016,NovaMart Chandigarh,Express Store,Chandigarh,Chandigarh,India,Sneha Das,6534,2020
+STR017,NovaMart Visakhapatnam,Hypermarket,Visakhapatnam,Andhra Pradesh,India,Vikram Patel,9814,2014
+STR018,NovaMart Guwahati,Express Store,Guwahati,Assam,India,Amit Sharma,12181,2014
+STR019,NovaMart Jaipur,Hypermarket,Jaipur,Rajasthan,India,Rohit Mishra,12776,2012
+STR020,NovaMart Ahmedabad,Supermarket,Ahmedabad,Gujarat,India,Amit Sharma,9213,2012
+STR021,NovaMart Ahmedabad,Hypermarket,Ahmedabad,Gujarat,India,Arjun Kumar,3526,2019
+STR022,NovaMart Mumbai,Express Store,Mumbai,Maharashtra,India,Neha Gupta,13420,2013
+STR023,NovaMart Visakhapatnam,Supermarket,Visakhapatnam,Andhra Pradesh,India,Anjali Sahoo,9659,2024
+STR024,NovaMart Delhi,Supermarket,Delhi,Delhi,India,Rahul Singh,11861,2018
+STR025,NovaMart Pune,Express Store,Pune,Maharashtra,India,Priya Verma,5257,2013
+STR026,NovaMart Surat,Supermarket,Surat,Gujarat,India,Sneha Das,4797,2025
+STR027,NovaMart Indore,Express Store,Indore,Madhya Pradesh,India,Vikram Patel,12947,2013
+STR028,NovaMart Ahmedabad,Express Store,Ahmedabad,Gujarat,India,Amit Sharma,10780,2025
+STR029,NovaMart Guwahati,Express Store,Guwahati,Assam,India,Sneha Das,10381,2019
+STR030,NovaMart Kolkata,Express Store,Kolkata,West Bengal,India,Arjun Kumar,4063,2024
+STR031,NovaMart Delhi,Supermarket,Delhi,Delhi,India,Amit Sharma,13999,2014
+STR032,NovaMart Ranchi,Supermarket,Ranchi,Jharkhand,India,Rahul Singh,12028,2025
+STR033,NovaMart Patna,Hypermarket,Patna,Bihar,India,Amit Sharma,4618,2023
+STR034,NovaMart Bhubaneswar,Supermarket,Bhubaneswar,Odisha,India,Rahul Singh,10942,2016
+STR035,NovaMart Kolkata,Express Store,Kolkata,West Bengal,India,Vikram Patel,5565,2019
+STR036,NovaMart Ranchi,Supermarket,Ranchi,Jharkhand,India,Arjun Kumar,5352,2012
+STR037,NovaMart Lucknow,Hypermarket,Lucknow,Uttar Pradesh,India,Rahul Singh,6056,2022
+STR038,NovaMart Kolkata,Express Store,Kolkata,West Bengal,India,Pooja Nair,4169,2017
+STR039,NovaMart Nagpur,Hypermarket,Nagpur,Maharashtra,India,Vikram Patel,5412,2022
+STR040,NovaMart Kochi,Express Store,Kochi,Kerala,India,Arjun Kumar,10861,2025
+STR041,NovaMart Kochi,Express Store,Kochi,Kerala,India,Rohit Mishra,13872,2012
+STR042,NovaMart Pune,Hypermarket,Pune,Maharashtra,India,Rohit Mishra,4056,2017
+STR043,NovaMart Kolkata,Hypermarket,Kolkata,West Bengal,India,Sneha Das,9449,2025
+STR044,NovaMart Nagpur,Express Store,Nagpur,Maharashtra,India,Priya Verma,10898,2025
+STR045,NovaMart Bengaluru,Supermarket,Bengaluru,Karnataka,India,Amit Sharma,14948,2017
+STR046,NovaMart Hyderabad,Supermarket,Hyderabad,Telangana,India,Vikram Patel,3211,2019
+STR047,NovaMart Kolkata,Supermarket,Kolkata,West Bengal,India,Priya Verma,10975,2012
+STR048,NovaMart Chandigarh,Supermarket,Chandigarh,Chandigarh,India,Pooja Nair,6650,2019
+STR049,NovaMart Kochi,Supermarket,Kochi,Kerala,India,Sneha Das,5751,2019
+STR050,NovaMart Mumbai,Hypermarket,Mumbai,Maharashtra,India,Anjali Sahoo,8499,2024
+STR051,NovaMart Mumbai,Supermarket,Mumbai,Maharashtra,India,Pooja Nair,8092,2016
+STR052,NovaMart Hyderabad,Hypermarket,Hyderabad,Telangana,India,Arjun Kumar,6946,2022
+STR053,NovaMart Visakhapatnam,Express Store,Visakhapatnam,Andhra Pradesh,India,Amit Sharma,8156,2024
+STR054,NovaMart Chennai,Express Store,Chennai,Tamil Nadu,India,Neha Gupta,5798,2025
+STR055,NovaMart Surat,Hypermarket,Surat,Gujarat,India,Pooja Nair,6833,2022
+STR056,NovaMart Surat,Hypermarket,Surat,Gujarat,India,Neha Gupta,6635,2023
+STR057,NovaMart Guwahati,Supermarket,Guwahati,Assam,India,Vikram Patel,11285,2018
+STR058,NovaMart Ranchi,Express Store,Ranchi,Jharkhand,India,Amit Sharma,9836,2021
+STR059,NovaMart Surat,Express Store,Surat,Gujarat,India,Amit Sharma,5786,2013
+STR060,NovaMart Pune,Supermarket,Pune,Maharashtra,India,Anjali Sahoo,12023,2020
+STR061,NovaMart Patna,Hypermarket,Patna,Bihar,India,Priya Verma,10239,2017
+STR062,NovaMart Chandigarh,Express Store,Chandigarh,Chandigarh,India,Priya Verma,4299,2021
+STR063,NovaMart Chandigarh,Supermarket,Chandigarh,Chandigarh,India,Pooja Nair,8612,2016
+STR064,NovaMart Ahmedabad,Hypermarket,Ahmedabad,Gujarat,India,Anjali Sahoo,3635,2018
+STR065,NovaMart Indore,Supermarket,Indore,Madhya Pradesh,India,Pooja Nair,4318,2015
+STR066,NovaMart Surat,Supermarket,Surat,Gujarat,India,Rohit Mishra,6262,2025
+STR067,NovaMart Surat,Express Store,Surat,Gujarat,India,Amit Sharma,8953,2024
+STR068,NovaMart Bhubaneswar,Express Store,Bhubaneswar,Odisha,India,Vikram Patel,5131,2016
+STR069,NovaMart Bhubaneswar,Hypermarket,Bhubaneswar,Odisha,India,Rohit Mishra,7533,2013
+STR070,NovaMart Patna,Supermarket,Patna,Bihar,India,Anjali Sahoo,5939,2015
+STR071,NovaMart Hyderabad,Express Store,Hyderabad,Telangana,India,Rohit Mishra,4957,2014
+STR072,NovaMart Kochi,Hypermarket,Kochi,Kerala,India,Arjun Kumar,3250,2024
+STR073,NovaMart Guwahati,Express Store,Guwahati,Assam,India,Anjali Sahoo,4648,2018
+STR074,NovaMart Bengaluru,Hypermarket,Bengaluru,Karnataka,India,Rahul Singh,11462,2021
+STR075,NovaMart Delhi,Express Store,Delhi,Delhi,India,Pooja Nair,4775,2023
+STR076,NovaMart Bengaluru,Express Store,Bengaluru,Karnataka,India,Pooja Nair,3045,2013
+STR077,NovaMart Nagpur,Express Store,Nagpur,Maharashtra,India,Rahul Singh,7132,2020
+STR078,NovaMart Pune,Supermarket,Pune,Maharashtra,India,Neha Gupta,13150,2013
+STR079,NovaMart Delhi,Supermarket,Delhi,Delhi,India,Pooja Nair,14885,2020
+STR080,NovaMart Lucknow,Supermarket,Lucknow,Uttar Pradesh,India,Priya Verma,14661,2023
+STR081,NovaMart Lucknow,Hypermarket,Lucknow,Uttar Pradesh,India,Rohit Mishra,7970,2013
+STR082,NovaMart Indore,Supermarket,Indore,Madhya Pradesh,India,Anjali Sahoo,9096,2025
+STR083,NovaMart Mumbai,Supermarket,Mumbai,Maharashtra,India,Amit Sharma,8007,2017
+STR084,NovaMart Guwahati,Supermarket,Guwahati,Assam,India,Priya Verma,5478,2017
+STR085,NovaMart Patna,Express Store,Patna,Bihar,India,Priya Verma,9763,2016
+STR086,NovaMart Patna,Supermarket,Patna,Bihar,India,Vikram Patel,5890,2024
+STR087,NovaMart Kochi,Supermarket,Kochi,Kerala,India,Rahul Singh,13097,2024
+STR088,NovaMart Nagpur,Hypermarket,Nagpur,Maharashtra,India,Rohit Mishra,6556,2019
+STR089,NovaMart Kolkata,Hypermarket,Kolkata,West Bengal,India,Sneha Das,7446,2019
+STR090,NovaMart Nagpur,Supermarket,Nagpur,Maharashtra,India,Sneha Das,9605,2021
+STR091,NovaMart Guwahati,Supermarket,Guwahati,Assam,India,Sneha Das,6983,2013
+STR092,NovaMart Patna,Hypermarket,Patna,Bihar,India,Rahul Singh,14308,2025
+STR093,NovaMart Indore,Supermarket,Indore,Madhya Pradesh,India,Pooja Nair,9765,2014
+STR094,NovaMart Visakhapatnam,Hypermarket,Visakhapatnam,Andhra Pradesh,India,Neha Gupta,7302,2020
+STR095,NovaMart Bhubaneswar,Supermarket,Bhubaneswar,Odisha,India,Priya Verma,13844,2024
+STR096,NovaMart Chandigarh,Hypermarket,Chandigarh,Chandigarh,India,Rahul Singh,12403,2017
+STR097,NovaMart Chennai,Hypermarket,Chennai,Tamil Nadu,India,Arjun Kumar,8716,2013
+STR098,NovaMart Visakhapatnam,Supermarket,Visakhapatnam,Andhra Pradesh,India,Arjun Kumar,10451,2021
+STR099,NovaMart Patna,Supermarket,Patna,Bihar,India,Priya Verma,3281,2019
+STR100,NovaMart Chandigarh,Hypermarket,Chandigarh,Chandigarh,India,Vikram Patel,9021,2023

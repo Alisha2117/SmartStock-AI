@@ -1,0 +1,22 @@
+INDIAN_LOCATIONS = [
+    ("Mumbai", "Maharashtra"),
+    ("Delhi", "Delhi"),
+    ("Bengaluru", "Karnataka"),
+    ("Hyderabad", "Telangana"),
+    ("Chennai", "Tamil Nadu"),
+    ("Kolkata", "West Bengal"),
+    ("Ahmedabad", "Gujarat"),
+    ("Pune", "Maharashtra"),
+    ("Jaipur", "Rajasthan"),
+    ("Lucknow", "Uttar Pradesh"),
+    ("Bhubaneswar", "Odisha"),
+    ("Patna", "Bihar"),
+    ("Ranchi", "Jharkhand"),
+    ("Nagpur", "Maharashtra"),
+    ("Indore", "Madhya Pradesh"),
+    ("Kochi", "Kerala"),
+    ("Visakhapatnam", "Andhra Pradesh"),
+    ("Surat", "Gujarat"),
+    ("Chandigarh", "Chandigarh"),
+    ("Guwahati", "Assam")
+]

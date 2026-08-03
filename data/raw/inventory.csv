@@ -1,0 +1,100 @@
+Product_ID,Product_Name,Category,Current_Stock,Minimum_Stock,Maximum_Stock,Reorder_Level
+P00001,Samsung Pro,Electronics,166,36,597,58
+P00002,Samsung Plus,Electronics,29,57,605,91
+P00003,Samsung Ultra,Electronics,365,33,573,56
+P00004,Samsung Lite,Electronics,79,40,520,60
+P00005,Samsung Max,Electronics,476,47,490,81
+P00006,Apple Pro,Electronics,203,69,662,119
+P00007,Apple Plus,Electronics,309,79,774,123
+P00008,Apple Ultra,Electronics,292,41,722,84
+P00009,Apple Lite,Electronics,183,46,759,85
+P00010,Apple Max,Electronics,484,70,723,111
+P00011,OnePlus Pro,Electronics,430,55,689,85
+P00012,OnePlus Plus,Electronics,71,65,564,108
+P00013,OnePlus Ultra,Electronics,139,43,650,79
+P00014,OnePlus Lite,Electronics,68,60,740,101
+P00015,OnePlus Max,Electronics,248,62,771,84
+P00016,Xiaomi Pro,Electronics,478,51,783,73
+P00017,Xiaomi Plus,Electronics,114,39,484,76
+P00018,Xiaomi Ultra,Electronics,380,50,687,95
+P00019,Xiaomi Lite,Electronics,336,66,684,101
+P00020,Xiaomi Max,Electronics,376,72,688,103
+P00021,Realme Pro,Electronics,155,47,626,97
+P00022,Realme Plus,Electronics,356,61,619,90
+P00023,Realme Ultra,Electronics,223,65,520,112
+P00024,Realme Lite,Electronics,69,53,631,99
+P00025,Realme Max,Electronics,368,41,420,74
+P00026,Dell Inspiron,Electronics,240,68,523,98
+P00027,Dell Pavilion,Electronics,238,54,757,92
+P00028,Dell ThinkPad,Electronics,197,80,655,105
+P00029,Dell Vivobook,Electronics,500,75,506,96
+P00030,Dell Nitro,Electronics,483,46,422,76
+P00031,HP Inspiron,Electronics,76,53,574,77
+P00032,HP Pavilion,Electronics,269,69,573,103
+P00033,HP ThinkPad,Electronics,335,74,421,123
+P00034,HP Vivobook,Electronics,305,75,586,107
+P00035,HP Nitro,Electronics,144,72,436,115
+P00036,Lenovo Inspiron,Electronics,294,61,741,91
+P00037,Lenovo Pavilion,Electronics,436,38,561,74
+P00038,Lenovo ThinkPad,Electronics,460,38,561,58
+P00039,Lenovo Vivobook,Electronics,192,80,793,129
+P00040,Lenovo Nitro,Electronics,484,57,793,103
+P00041,Asus Inspiron,Electronics,34,41,405,80
+P00042,Asus Pavilion,Electronics,78,69,461,115
+P00043,Asus ThinkPad,Electronics,161,74,732,109
+P00044,Asus Vivobook,Electronics,48,68,505,111
+P00045,Asus Nitro,Electronics,295,69,718,106
+P00046,Acer Inspiron,Electronics,78,54,430,97
+P00047,Acer Pavilion,Electronics,299,75,763,104
+P00048,Acer ThinkPad,Electronics,132,51,435,94
+P00049,Acer Vivobook,Electronics,496,43,611,90
+P00050,Acer Nitro,Electronics,468,43,600,68
+P00051,Sony 4K,Electronics,304,68,716,95
+P00052,Sony OLED,Electronics,166,78,426,122
+P00053,Sony QLED,Electronics,387,38,521,70
+P00054,Sony Smart TV,Electronics,332,31,725,73
+P00055,LG 4K,Electronics,303,78,491,111
+P00056,LG OLED,Electronics,319,44,659,85
+P00057,LG QLED,Electronics,303,38,455,64
+P00058,LG Smart TV,Electronics,253,74,720,118
+P00059,Samsung 4K,Electronics,20,32,773,63
+P00060,Samsung OLED,Electronics,149,71,520,103
+P00061,Samsung QLED,Electronics,35,71,616,95
+P00062,Samsung Smart TV,Electronics,32,62,495,86
+P00063,Mi 4K,Electronics,430,55,592,88
+P00064,Mi OLED,Electronics,186,68,652,105
+P00065,Mi QLED,Electronics,164,48,634,97
+P00066,Mi Smart TV,Electronics,302,34,721,62
+P00067,India Gate 5kg,Groceries,296,80,700,116
+P00068,India Gate 10kg,Groceries,245,35,580,84
+P00069,India Gate 25kg,Groceries,124,39,773,84
+P00070,Daawat 5kg,Groceries,469,75,683,122
+P00071,Daawat 10kg,Groceries,448,65,661,97
+P00072,Daawat 25kg,Groceries,211,77,650,122
+P00073,Fortune 5kg,Groceries,106,36,540,84
+P00074,Fortune 10kg,Groceries,63,53,680,89
+P00075,Fortune 25kg,Groceries,335,59,659,102
+P00076,Fortune 1L,Groceries,265,54,691,104
+P00077,Fortune 5L,Groceries,87,58,607,108
+P00078,Saffola 1L,Groceries,285,76,442,96
+P00079,Saffola 5L,Groceries,189,51,456,73
+P00080,Dhara 1L,Groceries,367,68,779,106
+P00081,Dhara 5L,Groceries,105,72,453,110
+P00082,Levis Slim Fit,Clothing,458,65,712,89
+P00083,Levis Regular Fit,Clothing,135,58,723,95
+P00084,Levis Casual,Clothing,421,65,520,105
+P00085,Peter England Slim Fit,Clothing,65,48,422,83
+P00086,Peter England Regular Fit,Clothing,284,43,637,81
+P00087,Peter England Casual,Clothing,326,77,402,121
+P00088,Allen Solly Slim Fit,Clothing,451,43,420,67
+P00089,Allen Solly Regular Fit,Clothing,118,35,680,80
+P00090,Allen Solly Casual,Clothing,203,43,402,92
+P00091,Nike Running,Clothing,121,61,466,111
+P00092,Nike Sports,Clothing,397,44,526,66
+P00093,Nike Casual,Clothing,109,45,610,80
+P00094,Adidas Running,Clothing,494,55,661,97
+P00095,Adidas Sports,Clothing,143,65,477,105
+P00096,Adidas Casual,Clothing,245,78,444,115
+P00097,Puma Running,Clothing,170,46,775,77
+P00098,Puma Sports,Clothing,309,75,765,97
+P00099,Puma Casual,Clothing,231,77,534,104

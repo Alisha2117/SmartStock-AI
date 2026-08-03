@@ -1,0 +1,38 @@
+Supplier_ID,Supplier_Name,Category,Lead_Time_Days,Reliability_Score,Phone,Email,City,State,Country
+SUP001,Samsung India,Electronics,12,89.65,+911333719657,xkurian@narasimhan.info,Lucknow,Uttar Pradesh,India
+SUP002,Apple India,Electronics,5,95.73,0599251705,ronithdara@mukherjee-kamdar.com,Jaipur,Rajasthan,India
+SUP003,Sony India,Electronics,2,85.29,03666540765,ati41@desai.info,Chennai,Tamil Nadu,India
+SUP004,LG Electronics,Electronics,14,87.25,01759019906,vkhare@sahni-kanda.com,Pune,Maharashtra,India
+SUP005,Dell Technologies,Electronics,2,85.03,+916177188444,xmurty@sur.biz,Lucknow,Uttar Pradesh,India
+SUP006,HP India,Electronics,14,87.34,04251615308,kandaamol@gupta.biz,Ranchi,Jharkhand,India
+SUP007,Lenovo India,Electronics,14,93.13,03891527008,poojagill@rana.com,Patna,Bihar,India
+SUP008,Boat Lifestyle,Electronics,11,91.78,01094960765,woak@bassi.net,Ranchi,Jharkhand,India
+SUP009,Nestle India,Groceries,6,86.03,+914590597931,lkapoor@shan-chacko.com,Hyderabad,Telangana,India
+SUP010,Amul,Groceries,15,91.55,9161165596,niharikadar@subramaniam.org,Bengaluru,Karnataka,India
+SUP011,ITC Ltd,Groceries,12,85.89,8723512490,kantdeepa@joshi.com,Nagpur,Maharashtra,India
+SUP012,Britannia,Groceries,5,99.31,+910145596371,thakuransh@shanker-dave.info,Indore,Madhya Pradesh,India
+SUP013,Parle,Groceries,9,99.47,06399873358,mahajangarima@atwal-cherian.com,Jaipur,Rajasthan,India
+SUP014,Tata Consumer Products,Groceries,3,95.2,09537775492,sandalchampak@srivastava-chada.com,Ahmedabad,Gujarat,India
+SUP015,Fortune Foods,Groceries,7,87.57,+911042210000,bhardwajleela@karpe-sanghvi.com,Mumbai,Maharashtra,India
+SUP016,MDH Spices,Groceries,8,90.2,+919971583398,fvarghese@balasubramanian.net,Chennai,Tamil Nadu,India
+SUP017,Nike India,Clothing,3,86.85,09111705721,rishichada@lall.com,Nagpur,Maharashtra,India
+SUP018,Adidas India,Clothing,12,92.83,1701678076,saanvi39@master-dhaliwal.org,Bhubaneswar,Odisha,India
+SUP019,Puma India,Clothing,7,94.86,+917706401503,dadaqadim@narang-ramachandran.com,Kochi,Kerala,India
+SUP020,Levi's,Clothing,8,86.13,06205138408,shaonkar@goel.info,Chandigarh,Chandigarh,India
+SUP021,Zara,Clothing,6,90.64,09731174046,pinglejason@mitter-dhaliwal.com,Delhi,Delhi,India
+SUP022,H&M,Clothing,4,86.35,00017727479,hamsinitiwari@thaman-gopal.com,Bengaluru,Karnataka,India
+SUP023,Allen Solly,Clothing,6,93.92,+915540823371,fariqrastogi@sharaf.com,Hyderabad,Telangana,India
+SUP024,Peter England,Clothing,13,86.55,06168099584,siyasinghal@lad-dugar.com,Ahmedabad,Gujarat,India
+SUP025,Loreal,Beauty,7,85.73,07324911778,indali45@sule.com,Delhi,Delhi,India
+SUP026,Lakme,Beauty,15,87.98,01158378797,gabaaashi@minhas.info,Chandigarh,Chandigarh,India
+SUP027,Mamaearth,Beauty,15,93.83,+917479552344,gavin38@nair-brar.biz,Kochi,Kerala,India
+SUP028,Nivea,Beauty,12,93.79,9368795247,wbumb@khare.biz,Kolkata,West Bengal,India
+SUP029,Dove,Beauty,13,98.29,09579741283,dayalishwar@sathe.org,Patna,Bihar,India
+SUP030,Himalaya,Beauty,10,97.79,+912643753983,chackosimon@rout-thakkar.com,Kolkata,West Bengal,India
+SUP031,Biotique,Beauty,3,88.72,+919306059769,oniwason@banerjee.biz,Bhubaneswar,Odisha,India
+SUP032,Prestige,Home & Kitchen,12,99.73,06961174087,gokhalearadhana@anne.com,Nagpur,Maharashtra,India
+SUP033,Philips,Home & Kitchen,4,88.61,03064017237,norividhi@kanda.com,Bhubaneswar,Odisha,India
+SUP034,Milton,Home & Kitchen,11,94.69,9934728469,balaymitali@prakash-dhillon.com,Chandigarh,Chandigarh,India
+SUP035,Cello,Home & Kitchen,11,97.77,4372863675,ishaupadhyay@desai.info,Patna,Bihar,India
+SUP036,Wonderchef,Home & Kitchen,5,91.69,+919148714768,pantyagnesh@yohannan-gade.com,Ranchi,Jharkhand,India
+SUP037,Borosil,Home & Kitchen,10,99.18,01898961415,amol59@parekh.com,Chennai,Tamil Nadu,India

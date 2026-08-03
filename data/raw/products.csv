@@ -1,0 +1,100 @@
+Product_ID,Category,Subcategory,Brand,Product_Name,Cost_Price,Selling_Price,Profit_Margin
+P00001,Electronics,Mobile,Samsung,Samsung Pro,9042,12077.07,33.57
+P00002,Electronics,Mobile,Samsung,Samsung Plus,18906,26290.98,39.06
+P00003,Electronics,Mobile,Samsung,Samsung Ultra,39848,48107.3,20.73
+P00004,Electronics,Mobile,Samsung,Samsung Lite,11155,15944.6,42.94
+P00005,Electronics,Mobile,Samsung,Samsung Max,18264,21976.13,20.32
+P00006,Electronics,Mobile,Apple,Apple Pro,21240,26601.47,25.24
+P00007,Electronics,Mobile,Apple,Apple Plus,35753,42344.65,18.44
+P00008,Electronics,Mobile,Apple,Apple Ultra,5924,8439.55,42.46
+P00009,Electronics,Mobile,Apple,Apple Lite,1520,2073.84,36.44
+P00010,Electronics,Mobile,Apple,Apple Max,7442,10312.13,38.57
+P00011,Electronics,Mobile,OnePlus,OnePlus Pro,31310,40497.01,29.34
+P00012,Electronics,Mobile,OnePlus,OnePlus Plus,33566,40485.37,20.61
+P00013,Electronics,Mobile,OnePlus,OnePlus Ultra,15427,18877.96,22.37
+P00014,Electronics,Mobile,OnePlus,OnePlus Lite,18791,25917.08,37.92
+P00015,Electronics,Mobile,OnePlus,OnePlus Max,49174,65429.87,33.06
+P00016,Electronics,Mobile,Xiaomi,Xiaomi Pro,34762,49897.99,43.54
+P00017,Electronics,Mobile,Xiaomi,Xiaomi Plus,39938,47466.73,18.85
+P00018,Electronics,Mobile,Xiaomi,Xiaomi Ultra,8482,11517.15,35.78
+P00019,Electronics,Mobile,Xiaomi,Xiaomi Lite,49413,58572.46,18.54
+P00020,Electronics,Mobile,Xiaomi,Xiaomi Max,12401,17632.29,42.18
+P00021,Electronics,Mobile,Realme,Realme Pro,26021,32070.87,23.25
+P00022,Electronics,Mobile,Realme,Realme Plus,46065,57916.58,25.73
+P00023,Electronics,Mobile,Realme,Realme Ultra,42222,53494.99,26.7
+P00024,Electronics,Mobile,Realme,Realme Lite,8270,9955.79,20.38
+P00025,Electronics,Mobile,Realme,Realme Max,33454,44682.15,33.56
+P00026,Electronics,Laptop,Dell,Dell Inspiron,268,319.69,19.29
+P00027,Electronics,Laptop,Dell,Dell Pavilion,36458,42117.79,15.52
+P00028,Electronics,Laptop,Dell,Dell ThinkPad,9206,12205.19,32.58
+P00029,Electronics,Laptop,Dell,Dell Vivobook,14710,19062.44,29.59
+P00030,Electronics,Laptop,Dell,Dell Nitro,41051,54275.18,32.21
+P00031,Electronics,Laptop,HP,HP Inspiron,3404,4367.84,28.31
+P00032,Electronics,Laptop,HP,HP Pavilion,21576,24961.03,15.69
+P00033,Electronics,Laptop,HP,HP ThinkPad,49851,61504.92,23.38
+P00034,Electronics,Laptop,HP,HP Vivobook,39218,48141.84,22.75
+P00035,Electronics,Laptop,HP,HP Nitro,17011,24342.08,43.1
+P00036,Electronics,Laptop,Lenovo,Lenovo Inspiron,48504,57117.85,17.76
+P00037,Electronics,Laptop,Lenovo,Lenovo Pavilion,34695,46516.91,34.07
+P00038,Electronics,Laptop,Lenovo,Lenovo ThinkPad,33523,42410.78,26.51
+P00039,Electronics,Laptop,Lenovo,Lenovo Vivobook,20085,27345.68,36.15
+P00040,Electronics,Laptop,Lenovo,Lenovo Nitro,22668,26411.18,16.51
+P00041,Electronics,Laptop,Asus,Asus Inspiron,42928,55439.38,29.15
+P00042,Electronics,Laptop,Asus,Asus Pavilion,49227,67112.34,36.33
+P00043,Electronics,Laptop,Asus,Asus ThinkPad,1872,2412.88,28.89
+P00044,Electronics,Laptop,Asus,Asus Vivobook,15590,19180.78,23.03
+P00045,Electronics,Laptop,Asus,Asus Nitro,35156,44366.33,26.2
+P00046,Electronics,Laptop,Acer,Acer Inspiron,20101,27540.18,37.01
+P00047,Electronics,Laptop,Acer,Acer Pavilion,21828,26131.88,19.72
+P00048,Electronics,Laptop,Acer,Acer ThinkPad,35832,45867.0,28.01
+P00049,Electronics,Laptop,Acer,Acer Vivobook,40898,50545.18,23.59
+P00050,Electronics,Laptop,Acer,Acer Nitro,34092,43331.42,27.1
+P00051,Electronics,Television,Sony,Sony 4K,23050,31806.9,37.99
+P00052,Electronics,Television,Sony,Sony OLED,11318,14188.36,25.36
+P00053,Electronics,Television,Sony,Sony QLED,19223,24618.63,28.07
+P00054,Electronics,Television,Sony,Sony Smart TV,45284,54468.91,20.28
+P00055,Electronics,Television,LG,LG 4K,43509,52172.89,19.91
+P00056,Electronics,Television,LG,LG OLED,17095,24205.96,41.6
+P00057,Electronics,Television,LG,LG QLED,45423,61906.21,36.29
+P00058,Electronics,Television,LG,LG Smart TV,44849,64338.26,43.46
+P00059,Electronics,Television,Samsung,Samsung 4K,570,751.24,31.8
+P00060,Electronics,Television,Samsung,Samsung OLED,17622,22566.13,28.06
+P00061,Electronics,Television,Samsung,Samsung QLED,18425,22165.74,20.3
+P00062,Electronics,Television,Samsung,Samsung Smart TV,9831,11382.8,15.78
+P00063,Electronics,Television,Mi,Mi 4K,28761,34394.29,19.59
+P00064,Electronics,Television,Mi,Mi OLED,31289,36797.3,17.6
+P00065,Electronics,Television,Mi,Mi QLED,9829,12485.82,27.03
+P00066,Electronics,Television,Mi,Mi Smart TV,13466,18126.39,34.61
+P00067,Groceries,Rice,India Gate,India Gate 5kg,3921,4832.52,23.25
+P00068,Groceries,Rice,India Gate,India Gate 10kg,16315,20320.78,24.55
+P00069,Groceries,Rice,India Gate,India Gate 25kg,10331,13218.18,27.95
+P00070,Groceries,Rice,Daawat,Daawat 5kg,14445,20364.76,40.98
+P00071,Groceries,Rice,Daawat,Daawat 10kg,4449,5555.6,24.87
+P00072,Groceries,Rice,Daawat,Daawat 25kg,36799,45940.09,24.84
+P00073,Groceries,Rice,Fortune,Fortune 5kg,18819,26497.86,40.8
+P00074,Groceries,Rice,Fortune,Fortune 10kg,1956,2565.91,31.18
+P00075,Groceries,Rice,Fortune,Fortune 25kg,12469,15838.67,27.02
+P00076,Groceries,Oil,Fortune,Fortune 1L,971,1248.12,28.54
+P00077,Groceries,Oil,Fortune,Fortune 5L,552,745.8,35.11
+P00078,Groceries,Oil,Saffola,Saffola 1L,44379,57536.65,29.65
+P00079,Groceries,Oil,Saffola,Saffola 5L,16730,22363.85,33.68
+P00080,Groceries,Oil,Dhara,Dhara 1L,25162,31306.08,24.42
+P00081,Groceries,Oil,Dhara,Dhara 5L,21981,27487.43,25.05
+P00082,Clothing,Shirts,Levis,Levis Slim Fit,2674,3325.92,24.38
+P00083,Clothing,Shirts,Levis,Levis Regular Fit,36664,48988.51,33.61
+P00084,Clothing,Shirts,Levis,Levis Casual,5557,7612.57,36.99
+P00085,Clothing,Shirts,Peter England,Peter England Slim Fit,31111,38973.04,25.27
+P00086,Clothing,Shirts,Peter England,Peter England Regular Fit,5551,7720.35,39.08
+P00087,Clothing,Shirts,Peter England,Peter England Casual,17979,25179.77,40.05
+P00088,Clothing,Shirts,Allen Solly,Allen Solly Slim Fit,10869,14759.59,35.8
+P00089,Clothing,Shirts,Allen Solly,Allen Solly Regular Fit,14837,21102.71,42.23
+P00090,Clothing,Shirts,Allen Solly,Allen Solly Casual,44566,52610.8,18.05
+P00091,Clothing,Shoes,Nike,Nike Running,41829,53569.66,28.07
+P00092,Clothing,Shoes,Nike,Nike Sports,10668,13106.58,22.86
+P00093,Clothing,Shoes,Nike,Nike Casual,40211,49154.53,22.24
+P00094,Clothing,Shoes,Adidas,Adidas Running,48996,61590.48,25.71
+P00095,Clothing,Shoes,Adidas,Adidas Sports,36113,49386.58,36.76
+P00096,Clothing,Shoes,Adidas,Adidas Casual,49412,56956.67,15.27
+P00097,Clothing,Shoes,Puma,Puma Running,48062,56403.02,17.35
+P00098,Clothing,Shoes,Puma,Puma Sports,24544,31716.86,29.22
+P00099,Clothing,Shoes,Puma,Puma Casual,42684,59093.49,38.44
