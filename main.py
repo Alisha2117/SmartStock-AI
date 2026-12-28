@@ -1,3 +1,4 @@
+from src.data_generator.generate_inventory import generate_inventory
 from src.data_generator.generate_suppliers import generate_suppliers
 from src.data_generator.generate_products import generate_products
 from src.data_generator.generate_stores import generate_stores
@@ -16,6 +17,7 @@ def main():
 
     print("\nGenerating Products...")
     generate_products()
+    generate_inventory()
 
     print("\nGenerating Stores...")
     generate_stores()
